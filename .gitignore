@@ -1,0 +1,11 @@
+node_modules
+.pnpm-store
+.next
+playwright-report
+test-results
+coverage
+.DS_Store
+*.tsbuildinfo
+
+# Reference image is kept at public/reference/game-map-reference.png.
+/รูปภาพที่สร้าง 3 (1).png
